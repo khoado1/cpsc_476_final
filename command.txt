@@ -1,3 +1,23 @@
+
+# Microduck
+kubectl create -f p6-microduck.yaml
+
+# verify scheduling
+kubectl get pods -n csuf-llm \
+  -l job-name=cl-cpsc476-p6-train
+
+# schedule diagnosing
+kubectl describe pod cl-cpsc476-p6-train-jddb6 \
+  -n csuf-llm | sed -n '/Events:/,$p'
+ 
+ kubectl get pod cl-cpsc476-p6-train-jddb6 \
+  -n csuf-llm -o wide
+
+ kubectl get pod cl-cpsc476-p6-train-jddb6 \
+  -n csuf-llm \
+  -o jsonpath='{.spec.schedulingGates}{"\n"}{.status.conditions}{"\n"}'
+ 
+ # Get history 
 history 1 | grep kubectl
 
 history 1 | less

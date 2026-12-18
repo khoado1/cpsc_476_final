@@ -1,4 +1,19 @@
 # Microduck
+
+kubectl create -f p6-microduck.yaml
+kubectl get pods -n csuf-llm \
+  -l job-name=cl-cpsc476-p6-train-v3 -w
+
+  
+kubectl create -f p6-microduck.yaml
+
+kubectl get pods -n csuf-llm \
+  -l job-name=cl-cpsc476-p6-train-retry -w
+  
+kubectl logs -f -n csuf-llm \
+  job/cl-cpsc476-p6-train-retry
+
+
 kubectl create -f p6-microduck.yaml
 
 # verify scheduling

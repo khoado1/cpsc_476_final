@@ -1,0 +1,4 @@
+
+image 1/1 /Users/samaltman/dev/cpsc_476_final/p1_yolo/bus.jpg: 640x480 4 persons, 1 bus, 5.7ms
+Speed: 66.8ms preprocess, 5.7ms inference, 6.9ms postprocess per image at shape (1, 3, 640, 480)
+Inference complete.

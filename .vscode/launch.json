@@ -2,6 +2,19 @@
     "version": "0.2.0",
     "configurations": [
         {
+            "name": "Debug CIFAR-10 Debug",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/p2_cifar10/DoKhoaProb2.py",
+            "cwd": "${workspaceFolder}/p2_cifar10",
+            "console": "integratedTerminal",
+            "justMyCode": false,
+            "env": {
+                "PYTORCH_ENABLE_MPS_FALLBACK": "1"
+            }
+
+        },
+        {
             "name": "Debug DoKhoaProb4Inference",
             "type": "debugpy",
             "request": "launch",

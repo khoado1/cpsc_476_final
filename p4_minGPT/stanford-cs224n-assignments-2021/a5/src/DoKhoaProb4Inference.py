@@ -6,7 +6,8 @@ import torch
 import utils
 
 
-MODEL_FILE = "vanilla.pretrain.params"
+#MODEL_FILE = "vanilla.finetune.params"
+MODEL_FILE = "myFineTuningModel.pt"
 OUTPUT_FILE = "myInferenceResults.out"
 
 

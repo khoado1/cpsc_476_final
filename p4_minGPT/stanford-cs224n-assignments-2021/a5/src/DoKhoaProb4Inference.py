@@ -1,8 +1,8 @@
 from pathlib import Path
 
-import torch
 import dataset
 import model
+import torch
 import utils
 
 

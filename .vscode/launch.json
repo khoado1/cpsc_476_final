@@ -1,0 +1,53 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug DoKhoaProb4Inference",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/p4_minGPT/stanford-cs224n-assignments-2021/a5/src/DoKhoaProb4Inference.py",
+            "cwd": "${workspaceFolder}/p4_minGPT/stanford-cs224n-assignments-2021/a5",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "env": {
+                "PYTORCH_ENABLE_MPS_FALLBACK": "1"
+            }
+        },
+        {
+            "name": "Debug DoKhoaProb4FineTuning",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/p4_minGPT/stanford-cs224n-assignments-2021/a5/src/DoKhoaProb4FineTuning.py",
+            "cwd": "${workspaceFolder}/p4_minGPT/stanford-cs224n-assignments-2021/a5",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "env": {
+                "PYTORCH_ENABLE_MPS_FALLBACK": "1"
+            }
+        },
+        {
+            "name": "Debug DoKhoaProb4Train",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/p4_minGPT/stanford-cs224n-assignments-2021/a5/src/DoKhoaProb4Train.py",
+            "cwd": "${workspaceFolder}/p4_minGPT/stanford-cs224n-assignments-2021/a5",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "env": {
+                "PYTORCH_ENABLE_MPS_FALLBACK": "1"
+            }
+        },
+        {
+            "name": "Debug active Python file",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "cwd": "${workspaceFolder}/p4_minGPT/stanford-cs224n-assignments-2021/a5",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "env": {
+                "PYTORCH_ENABLE_MPS_FALLBACK": "1"
+            }
+        }
+    ]
+}

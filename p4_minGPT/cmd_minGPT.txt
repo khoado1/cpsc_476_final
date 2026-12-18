@@ -1,0 +1,26 @@
+
+Checkpoint 3 -- Launch
+PYTORCH_ENABLE_MPS_FALLBACK=1 \
+python src/DoKhoaProb4Train.py
+
+Checkpoint 2 — Create the dedicated training script
+Create DoKhoaProb4Train.py inside a5/src, replacing the filename prefix with your actual name.
+
+Checkpoint 1 -- Set up Python
+From the a5 directory:
+
+# Python setup
+python3 -m venv .venv
+source .venv/bin/activate
+pip install torch numpy tqdm
+
+
+
+# prepare minGPT
+git clone --depth 1 --filter=blob:none --sparse \
+  https://github.com/amanchadha/stanford-cs224n-assignments-2021.git
+
+cd stanford-cs224n-assignments-2021
+git sparse-checkout set a5
+cd a5
+ls -lh

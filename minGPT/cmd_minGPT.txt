@@ -1,8 +1,0 @@
-# prepare minGPT
-git clone --depth 1 --filter=blob:none --sparse \
-  https://github.com/amanchadha/stanford-cs224n-assignments-2021.git
-
-cd stanford-cs224n-assignments-2021
-git sparse-checkout set a5
-cd a5
-ls -lh

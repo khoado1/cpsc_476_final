@@ -1,0 +1,116 @@
+Loading local ASR model: vosk-model-en-us-0.22-lgraph
+Microphone: MacBook Pro Microphone
+Sample rate: 48000 Hz; mono signed 16-bit PCM
+Live microphone recognition. No audio is saved to disk.
+Read the assigned passage. Press Ctrl+C when finished.
+
+PARTIAL: the
+PARTIAL: the orange
+PARTIAL: the orange county
+PARTIAL: the orange county register
+PARTIAL: the orange county
+PARTIAL: the orange county residents
+PARTIAL: the orange county residents are
+PARTIAL: the orange county residents are forty
+PARTIAL: the orange county residents are fortifying
+PARTIAL: the orange county residents are fortifying their
+PARTIAL: the orange county residents are fortifying their homes
+PARTIAL: the orange county residents are fortifying their homes with
+PARTIAL: the orange county residents are fortifying their homes with thousands
+PARTIAL: the orange county residents are fortifying their homes with thousands of
+PARTIAL: the orange county residents are fortifying their homes with thousands of sand
+PARTIAL: the orange county residents are fortifying their homes with thousands of
+PARTIAL: the orange county residents are fortifying their homes with thousands of sand bags
+PARTIAL: the orange county residents are fortifying their homes with thousands of sandbags
+PARTIAL: the orange county residents are fortifying their homes with thousands of sandbags friday
+FINAL: the orange county residents are fortifying their homes with thousands of bags friday morning
+PARTIAL: as
+PARTIAL: as water
+PARTIAL: as water levels
+PARTIAL: as water levels are
+PARTIAL: as water levels are expected
+PARTIAL: as water levels are expected to
+PARTIAL: as water levels are expected to reach
+PARTIAL: as water levels are expected to reach up to
+PARTIAL: as water levels are expected to reach up to eight
+PARTIAL: as water levels are expected to reach up to eight point
+PARTIAL: as water levels are expected to reach up to eight point five
+PARTIAL: as water levels are expected to reach up to eight point five feet
+PARTIAL: as water levels are expected to reach up to eight point five feet in
+PARTIAL: as water levels are expected to reach up to eight point five feet in huntington
+PARTIAL: as water levels are expected to reach up to eight point five feet in hunting
+PARTIAL: as water levels are expected to reach up to eight point five feet in huntington beach
+PARTIAL: as water levels are expected to reach up to eight point five feet in huntington beach prompting
+PARTIAL: as water levels are expected to reach up to eight point five feet in huntington beach prompting another
+PARTIAL: as water levels are expected to reach up to eight point five feet in huntington beach prompting another round
+PARTIAL: as water levels are expected to reach up to eight point five feet in huntington beach prompting another round of
+PARTIAL: as water levels are expected to reach up to eight point five feet in huntington beach prompting another round of pacific
+PARTIAL: as water levels are expected to reach up to eight point five feet in huntington beach prompting another round of pacific coast highway
+PARTIAL: as water levels are expected to reach up to eight point five feet in huntington beach prompting another round of pacific coast highway closures
+PARTIAL: as water levels are expected to reach up to eight point five feet in huntington beach prompting another round of pacific coast highway closures while
+PARTIAL: as water levels are expected to reach up to eight point five feet in huntington beach prompting another round of pacific coast highway closures while crews
+PARTIAL: as water levels are expected to reach up to eight point five feet in huntington beach prompting another round of pacific coast highway closures while crews worked
+PARTIAL: as water levels are expected to reach up to eight point five feet in huntington beach prompting another round of pacific coast highway closures while crews worked together
+PARTIAL: as water levels are expected to reach up to eight point five feet in huntington beach prompting another round of pacific coast highway closures while crews were
+PARTIAL: as water levels are expected to reach up to eight point five feet in huntington beach prompting another round of pacific coast highway closures while crews work to repair
+PARTIAL: as water levels are expected to reach up to eight point five feet in huntington beach prompting another round of pacific coast highway closures while crews work to repair railroad
+PARTIAL: as water levels are expected to reach up to eight point five feet in huntington beach prompting another round of pacific coast highway closures while crews work to repair railroad tracks
+PARTIAL: as water levels are expected to reach up to eight point five feet in huntington beach prompting another round of pacific coast highway closures while crews work to repair railroad tracks washed
+PARTIAL: as water levels are expected to reach up to eight point five feet in huntington beach prompting another round of pacific coast highway closures while crews work to repair railroad tracks washed out
+PARTIAL: as water levels are expected to reach up to eight point five feet in huntington beach prompting another round of pacific coast highway closures while crews work to repair railroad tracks washed out by
+PARTIAL: as water levels are expected to reach up to eight point five feet in huntington beach prompting another round of pacific coast highway closures while crews work to repair railroad tracks washed out by thanksgiving
+PARTIAL: as water levels are expected to reach up to eight point five feet in huntington beach prompting another round of pacific coast highway closures while crews work to repair railroad tracks washed out by thanksgivings
+PARTIAL: as water levels are expected to reach up to eight point five feet in huntington beach prompting another round of pacific coast highway closures while crews work to repair railroad tracks washed out by thanksgivings powerful
+FINAL: as water levels are expected to reach up to eight point five feet in huntington beach prompting another round of pacific coast highway closures while crews work to repair railroad tracks washed out by thanksgivings powerful search
+PARTIAL: the
+PARTIAL: the latest
+PARTIAL: the latest round
+PARTIAL: the latest round of
+PARTIAL: the latest round of king
+PARTIAL: the latest round of king tides
+PARTIAL: the latest round of king tides is
+PARTIAL: the latest round of king tides is expected to
+PARTIAL: the latest round of king tides is expected to peak
+PARTIAL: the latest round of king tides is expected to peak at
+PARTIAL: the latest round of king tides is expected to peak at a
+PARTIAL: the latest round of king tides is expected to peak at approximately
+PARTIAL: the latest round of king tides is expected to peak at approximately ten
+PARTIAL: the latest round of king tides is expected to peak at approximately ten ten
+PARTIAL: the latest round of king tides is expected to peak at approximately ten ten a m
+PARTIAL: the latest round of king tides is expected to peak at approximately ten ten a m in
+PARTIAL: the latest round of king tides is expected to peak at approximately ten ten a m in huntington
+PARTIAL: the latest round of king tides is expected to peak at approximately ten ten a m in huntington beach
+PARTIAL: the latest round of king tides is expected to peak at approximately ten ten a m in huntington beach where
+PARTIAL: the latest round of king tides is expected to peak at approximately ten ten a m in huntington beach where some
+PARTIAL: the latest round of king tides is expected to peak at approximately ten ten a m in huntington beach where some sunset
+PARTIAL: the latest round of king tides is expected to peak at approximately ten ten a m in huntington beach where some sunset beach
+PARTIAL: the latest round of king tides is expected to peak at approximately ten ten a m in huntington beach where some sunset beach home
+PARTIAL: the latest round of king tides is expected to peak at approximately ten ten a m in huntington beach where some sunset beach home owners
+PARTIAL: the latest round of king tides is expected to peak at approximately ten ten a m in huntington beach where some sunset beach home owners are
+PARTIAL: the latest round of king tides is expected to peak at approximately ten ten a m in huntington beach where some sunset beach home owners are still
+PARTIAL: the latest round of king tides is expected to peak at approximately ten ten a m in huntington beach where some sunset beach home owners are still grappling
+PARTIAL: the latest round of king tides is expected to peak at approximately ten ten a m in huntington beach where some sunset beach home owners are still grappling with
+PARTIAL: the latest round of king tides is expected to peak at approximately ten ten a m in huntington beach where some sunset beach home owners are still grappling with extensive
+PARTIAL: the latest round of king tides is expected to peak at approximately ten ten a m in huntington beach where some sunset beach home owners are still grappling with extensive flooding
+PARTIAL: the latest round of king tides is expected to peak at approximately ten ten a m in huntington beach where some sunset beach home owners are still grappling with extensive flood
+PARTIAL: the latest round of king tides is expected to peak at approximately ten ten a m in huntington beach where some sunset beach home owners are still grappling with extensive flood damage
+PARTIAL: the latest round of king tides is expected to peak at approximately ten ten a m in huntington beach where some sunset beach home owners are still grappling with extensive flood damage sustained
+PARTIAL: the latest round of king tides is expected to peak at approximately ten ten a m in huntington beach where some sunset beach home owners are still grappling with extensive flood damage sustained during
+PARTIAL: the latest round of king tides is expected to peak at approximately ten ten a m in huntington beach where some sunset beach home owners are still grappling with extensive flood damage sustained during similarly
+PARTIAL: the latest round of king tides is expected to peak at approximately ten ten a m in huntington beach where some sunset beach home owners are still grappling with extensive flood damage sustained during similarly high
+PARTIAL: the latest round of king tides is expected to peak at approximately ten ten a m in huntington beach where some sunset beach home owners are still grappling with extensive flood damage sustained during similarly high tides
+FINAL: the latest round of king tides is expected to peak at approximately ten ten a m in huntington beach where some sunset beach home owners are still grappling with extensive flood damage sustained during similarly high tides in
+PARTIAL: october
+FINAL: october
+PARTIAL: right
+FINAL: right
+PARTIAL: still
+PARTIAL: still the
+PARTIAL: still the transcript
+FINAL: still the transcript
+^C
+=== COMPLETE TRANSCRIPT ===
+the orange county residents are fortifying their homes with thousands of bags friday morning as water levels are expected to reach up to eight point five feet in huntington beach prompting another round of pacific coast highway closures while crews work to repair railroad tracks washed out by thanksgivings powerful search the latest round of king tides is expected to peak at approximately ten ten a m in huntington beach where some sunset beach home owners are still grappling with extensive flood damage sustained during similarly high tides in october right still the transcript
+
+Stopped. No audio files were created.
+(.venv) samaltman@Sams-MacBook-Pro-2 p3_asr % 

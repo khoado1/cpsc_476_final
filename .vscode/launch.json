@@ -51,11 +51,21 @@
             }
         },
         {
+            "name": "Debug DoKhoaProb3Mic",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/p3_asr/DoKhoaProb3Mic.py",
+            "python": "${workspaceFolder}/p3_asr/.venv/bin/python",
+            "cwd": "${workspaceFolder}/p3_asr",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
             "name": "Debug active Python file",
             "type": "debugpy",
             "request": "launch",
             "program": "${file}",
-            "cwd": "${workspaceFolder}/p4_minGPT/stanford-cs224n-assignments-2021/a5",
+            "cwd": "${fileDirname}",
             "console": "integratedTerminal",
             "justMyCode": true,
             "env": {

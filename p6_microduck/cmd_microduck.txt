@@ -31,3 +31,58 @@ kubectl describe pod cl-cpsc476-p6-train-jddb6 \
   -n csuf-llm \
   -o jsonpath='{.spec.schedulingGates}{"\n"}{.status.conditions}{"\n"}'
  
+
+ # Local setup
+ git clone https://github.com/pollen-robotics/microduck_rl.git
+cd microduck_rl
+
+uv --version
+uv python install 3.12
+uv sync
+
+uv run python --version
+# Should report Python 3.12.x
+
+# activation should give correct version
+source .venv/bin/activate
+python --version
+python3 --version
+
+# Prefer
+uv run <command>
+
+
+# Python version fix
+uv sync --python 3.12
+uv run --python 3.12 python --version
+
+# Training
+WANDB_MODE=disabled uv run train \
+  Mjlab-StandUp-Rough-MicroDuck \
+  --gpu-ids None \
+  --env.scene.num-envs 16 \
+  --agent.max-iterations 200
+
+# Find logs
+find logs/rsl_rl/microduck_stand \
+  -type f \( -name "*.pt" -o -name "*.onnx" \)
+
+# Inference and running of simulation
+uv run mjpython scripts/infer_policy.py \
+  --standing \
+  logs/rsl_rl/microduck_stand/2026-12-18_17-44-03_microduck_stand/2026-12-18_17-44-03_microduck_stand.onnx \
+  --new-cmd-obs
+
+
+# Use the professor's approved pretrained walking policy for a successful demonstration:
+
+mkdir -p checkpoints/microduck-walk-seed42
+
+curl -fL \
+  https://huggingface.co/arabellako22/microduck-walk-seed42/resolve/main/policy.onnx \
+  -o checkpoints/microduck-walk-seed42/policy.onnx
+
+# Run the instructor version
+uv run mjpython scripts/infer_policy.py \
+  --walking checkpoints/microduck-walk-seed42/policy.onnx \
+  --new-cmd-obs

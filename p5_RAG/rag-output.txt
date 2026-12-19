@@ -1,0 +1,53 @@
+CPSC 476 Edge AI: Problem 5 — Local RAG
+PDF: syllabus.pdf
+LLM: qwen2.5:1.5b
+Embedding model: nomic-embed-text
+Vector store: ChromaDB (in-memory)
+
+Extracted 24 pages into 32 chunks.
+Embedding dimension: 768
+Indexed 16/32 chunks
+Indexed 32/32 chunks
+ChromaDB records: 32
+
+========================================================================
+QUESTION: Who is the instructor of CPSC 476 Edge AI?
+
+Retrieved syllabus passages:
+
+[1] PDF page 1 | distance: 0.4817
+CPSC 476 Edge AI – Principles and Practices Department of Computer Science California State University, Fullerton Ning Chen, Ph.D., Professor Fall 2026 Instructor: Ning Chen, Ph.D. Office: CS-546 Email: Canvas email system (preferred), nchen@fullerton.edu (only if your Canvas system has issues) Phone: (657) 278-3293 Office Hours: CS-546, Monday and Wednesday 11:30 am to 12:30 pm in person and in office (No Zoom, in person ONLY) Monday 12:30 pm to 1:30 pm (No Zoom, in person ONLY) Email: Special Request (please help me out – thanks in advance): My email inbox receives too many emails. It becomes very difficult to manage (and I may miss your email). When you mail me, please visit Canvas first and use the Canvas email system to email. Please don't use my email address (nchen@fullerton.edu) to email me. This allows me to clearly see emails from my classes (typically, I have more than 150 students per semester). I understand that this will take you one or two minutes to open Canvas first. I appreciate your help and your kind consideration (your one minute may end up saving me 150 minutes). Q. I ended up using your email address (instead of the Canvas email system) to email you. Will you reply to my email? A. This will be just a best-effort, no guarantee (my email box just has too many spam; even if I picked your email without missing it, I may not have any idea about
+
+[2] PDF page 1 | distance: 0.5462
+email address (instead of the Canvas email system) to email you. Will you reply to my email? A. This will be just a best-effort, no guarantee (my email box just has too many spam; even if I picked your email without missing it, I may not have any idea about who you are (out of my five classes and 150+ students). Please help me out using the Canvas email system! Prerequisites: CPSC 362 or Computer Science graduate standing Course Description: Edge AI principles and applications in real-world scenarios. Explore various open-source software frameworks used for developing Edge AI applications. Explore key design patterns for edge AI apps. Evaluate hardware choices to optimize performance and power consumption for edge devices.
+
+[3] PDF page 2 | distance: 0.5483
+Course Learning Objective: Be able to grow technical competence in Edge AI Be able to comprehend critical theoretical-level concepts in the field of Edge AI Be able to develop hands-on skills in implementations and best practices in Edge AI. Performance Indicators This course covers the following departmental performance indicators: CODE, COOP, DESC, FB, FDBK, PROC, RESPEC, SPEAK, TEST, WRITE. Textbooks: AI at the Edge: Solving Real-World Problems with Embedded Machine Learning Situnayake, Daniel; Plunkett, Jenny ISBN 10: 1098120205 / ISBN 13: 9781098120207 Published by O'Reilly Media, 2023 Reading Materials (provided free of charge): Practical Edge AI – A Logical Questions and Answers Approach A class note by Ning Chen (In Progress) Reference Resources (All freely available on the Internet or ACM Digital Library, IEEE Xplore – CSUF students can access freely):
+
+[4] PDF page 5 | distance: 0.5739
+4 (9/14/2026) Chapter 3 The Hardware of Edge AI Module – Edge AI Hardware.ppt 5 (9/21/2026) Chapter 4 Algorithms for Edge AI Module – Algorithms for Edge AI.ppt 6 (9/28/2026) Chapter 5 Tools and Expertise Module – Tools and Expertise.ppt 7 (10/5/2026) Module – Edge AI Development Workflow (Texas Instruments).ppt Optional readings: Chapter 7 How to Build a Dataset Chapter 8 Designing Edge AI Applications 8 (10/12/2026) Module – Handwritten Digit Recognition (MNIST classification with CNN on Colab).ppt Optional reading: Chapter 9 Developing Edge AI Applications 9 (10/19/2026) Module – CIFAR-10 Image Classification on Colab.mp4 Optional reading: Chapter 10 Evaluating, Deploying, and Supporting Edge AI Applications 10 (10/26/2026) Module – YOLOv7 Overview and Playgound.ppt 11 (11/2/2026) Module – ARM RK3588 single board computer.ppt 12 (11/9/2026) Module – Inexpensive Edge AI (RK3588 and YOLOv8 example).ppt 13 (11/16/2026) Module – Automatic Speech Recognition (ASR) OpenAI Whisper.ppt 14 (11/23/2026) Fall Recess (No Classes) 15 (11/30/2026) Module – LLM on inexpensive edge devices.ppt 16 (12/7/2026) Module – Exploring source code of an LLM (minGPT).ppt 17 (12/14/2026) Final Exam Week (Hands-On Take Home Final Exam) Grading Policy: Grading is based on total points earned. Discussions (on Canvas): 20%
+
+RAG ANSWER:
+The instructor of CPSC 476 Edge AI is Ning Chen, Ph.D.
+
+========================================================================
+QUESTION: What is the late homework policy in the CPSC 476 Edge AI syllabus?
+
+Retrieved syllabus passages:
+
+[1] PDF page 1 | distance: 0.5520
+CPSC 476 Edge AI – Principles and Practices Department of Computer Science California State University, Fullerton Ning Chen, Ph.D., Professor Fall 2026 Instructor: Ning Chen, Ph.D. Office: CS-546 Email: Canvas email system (preferred), nchen@fullerton.edu (only if your Canvas system has issues) Phone: (657) 278-3293 Office Hours: CS-546, Monday and Wednesday 11:30 am to 12:30 pm in person and in office (No Zoom, in person ONLY) Monday 12:30 pm to 1:30 pm (No Zoom, in person ONLY) Email: Special Request (please help me out – thanks in advance): My email inbox receives too many emails. It becomes very difficult to manage (and I may miss your email). When you mail me, please visit Canvas first and use the Canvas email system to email. Please don't use my email address (nchen@fullerton.edu) to email me. This allows me to clearly see emails from my classes (typically, I have more than 150 students per semester). I understand that this will take you one or two minutes to open Canvas first. I appreciate your help and your kind consideration (your one minute may end up saving me 150 minutes). Q. I ended up using your email address (instead of the Canvas email system) to email you. Will you reply to my email? A. This will be just a best-effort, no guarantee (my email box just has too many spam; even if I picked your email without missing it, I may not have any idea about
+
+[2] PDF page 1 | distance: 0.5637
+email address (instead of the Canvas email system) to email you. Will you reply to my email? A. This will be just a best-effort, no guarantee (my email box just has too many spam; even if I picked your email without missing it, I may not have any idea about who you are (out of my five classes and 150+ students). Please help me out using the Canvas email system! Prerequisites: CPSC 362 or Computer Science graduate standing Course Description: Edge AI principles and applications in real-world scenarios. Explore various open-source software frameworks used for developing Edge AI applications. Explore key design patterns for edge AI apps. Evaluate hardware choices to optimize performance and power consumption for edge devices.
+
+[3] PDF page 5 | distance: 0.5939
+4 (9/14/2026) Chapter 3 The Hardware of Edge AI Module – Edge AI Hardware.ppt 5 (9/21/2026) Chapter 4 Algorithms for Edge AI Module – Algorithms for Edge AI.ppt 6 (9/28/2026) Chapter 5 Tools and Expertise Module – Tools and Expertise.ppt 7 (10/5/2026) Module – Edge AI Development Workflow (Texas Instruments).ppt Optional readings: Chapter 7 How to Build a Dataset Chapter 8 Designing Edge AI Applications 8 (10/12/2026) Module – Handwritten Digit Recognition (MNIST classification with CNN on Colab).ppt Optional reading: Chapter 9 Developing Edge AI Applications 9 (10/19/2026) Module – CIFAR-10 Image Classification on Colab.mp4 Optional reading: Chapter 10 Evaluating, Deploying, and Supporting Edge AI Applications 10 (10/26/2026) Module – YOLOv7 Overview and Playgound.ppt 11 (11/2/2026) Module – ARM RK3588 single board computer.ppt 12 (11/9/2026) Module – Inexpensive Edge AI (RK3588 and YOLOv8 example).ppt 13 (11/16/2026) Module – Automatic Speech Recognition (ASR) OpenAI Whisper.ppt 14 (11/23/2026) Fall Recess (No Classes) 15 (11/30/2026) Module – LLM on inexpensive edge devices.ppt 16 (12/7/2026) Module – Exploring source code of an LLM (minGPT).ppt 17 (12/14/2026) Final Exam Week (Hands-On Take Home Final Exam) Grading Policy: Grading is based on total points earned. Discussions (on Canvas): 20%
+
+[4] PDF page 2 | distance: 0.6088
+Course Learning Objective: Be able to grow technical competence in Edge AI Be able to comprehend critical theoretical-level concepts in the field of Edge AI Be able to develop hands-on skills in implementations and best practices in Edge AI. Performance Indicators This course covers the following departmental performance indicators: CODE, COOP, DESC, FB, FDBK, PROC, RESPEC, SPEAK, TEST, WRITE. Textbooks: AI at the Edge: Solving Real-World Problems with Embedded Machine Learning Situnayake, Daniel; Plunkett, Jenny ISBN 10: 1098120205 / ISBN 13: 9781098120207 Published by O'Reilly Media, 2023 Reading Materials (provided free of charge): Practical Edge AI – A Logical Questions and Answers Approach A class note by Ning Chen (In Progress) Reference Resources (All freely available on the Internet or ACM Digital Library, IEEE Xplore – CSUF students can access freely):
+
+RAG ANSWER:
+The late homework policy in the CPSC 476 Edge AI syllabus is not explicitly stated. However, based on the information provided, it appears that there is no mention of a late homework policy. The syllabus does not provide any guidance on how late submissions will be handled or what penalties, if any, will be applied for late submissions. Therefore, the answer is that there is no late homework policy in the syllabus.
+
+Completed both required syllabus questions.

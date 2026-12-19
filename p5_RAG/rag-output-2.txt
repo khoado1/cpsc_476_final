@@ -1,0 +1,57 @@
+CPSC 476 Edge AI: Problem 5 — Local RAG
+PDF: syllabus.pdf
+LLM: qwen2.5:1.5b
+Embedding model: nomic-embed-text
+Vector store: ChromaDB (in-memory)
+
+Extracted 24 pages into 32 chunks.
+Embedding dimension: 768
+Indexed 16/32 chunks
+Indexed 32/32 chunks
+ChromaDB records: 32
+
+========================================================================
+QUESTION: Who is the instructor of CPSC 476 Edge AI?
+
+Retrieved syllabus passages (hybrid keyword/vector ranking):
+
+[1] PDF page 1 | distance: 0.4817 | keyword matches: 1
+CPSC 476 Edge AI – Principles and Practices Department of Computer Science California State University, Fullerton Ning Chen, Ph.D., Professor Fall 2026 Instructor: Ning Chen, Ph.D. Office: CS-546 Email: Canvas email system (preferred), nchen@fullerton.edu (only if your Canvas system has issues) Phone: (657) 278-3293 Office Hours: CS-546, Monday and Wednesday 11:30 am to 12:30 pm in person and in office (No Zoom, in person ONLY) Monday 12:30 pm to 1:30 pm (No Zoom, in person ONLY) Email: Special Request (please help me out – thanks in advance): My email inbox receives too many emails. It becomes very difficult to manage (and I may miss your email). When you mail me, please visit Canvas first and use the Canvas email system to email. Please don't use my email address (nchen@fullerton.edu) to email me. This allows me to clearly see emails from my classes (typically, I have more than 150 students per semester). I understand that this will take you one or two minutes to open Canvas first. I appreciate your help and your kind consideration (your one minute may end up saving me 150 minutes). Q. I ended up using your email address (instead of the Canvas email system) to email you. Will you reply to my email? A. This will be just a best-effort, no guarantee (my email box just has too many spam; even if I picked your email without missing it, I may not have any idea about
+
+[2] PDF page 3 | distance: 0.6193 | keyword matches: 1
+Edge AI Software And Development Tools (https://github.com/TexasInstruments/edgeai) The Significance of Edge AI towards Real-time and Intelligent Enterprises (2023 International Conference on Intelligent and Innovative Technologies in Computing, Electrical and Electronics (IITCEE) available from IEEE Xplore) Model training & associated tools (https://github.com/TexasInstruments/edgeai-modelzoo) Model optimization tools (https://github.com/TexasInstruments/edgeai-torchvision#guidelines- for-model-training--quantization) Training repositories for various tasks (https://github.com/TexasInstruments/edgeai- mmdetection) Inference (and compilation) Tools (https://github.com/TexasInstruments/edgeai-tidl-tools) How to flash OS images to SD cards (https://etcher.balena.io/) https://git.ti.com/cgit/edgeai/edge_ai_apps Custom model - compile, benchmark and generate artifacts for deployment on SDK (https://github.com/TexasInstruments/edgeai) A Gentle Introduction to PyTorch for Beginners (2023) https://www.dataquest.io/blog/pytorch- for-beginners/ Open Compiler for AI Frameworks (NNVM): https://github.com/dmlc/nnvm TVM (Tensor Virtual Machine): https://github.com/dmlc/tvm Neural Compute Software Development Kit (provided by the course instructor at no charge per Imagination Technologies' license agreement) Sample code example 1: Wildlife Monitoring https://github.com/ai-at-the-edge/use-case- wildlife-monitoring Sample code example 2: Food Quality Assurance https://github.com/ai-at-the-edge/use-case- food-quality-assurance Sample code example 3: Consumer Products https://github.com/ai-at-the-edge/use-case- consumer-products Classify any Object using pre-trained CNN Model https://towardsdatascience.com/classify-any- object-using-pre-trained-cnn-model-77437d61e05f Orange Pi 5 Plus user manual? https://drive.google.com/drive/folders/1Ov3mZqnMOf_8wpNt9rDxoGIR1ray2iiy
+
+[3] PDF page 22 | distance: 0.7595 | keyword matches: 1
+chat Course-related issues – please contact the course instructor (via the Canvas email system) Technical Competencies: If you met the prerequisite requirements (CPSC 362 or Computer Science graduate standing), no other technical competencies are required. Additional Information: Student Civility: Please see UPS 100.006 (http://www.fullerton.edu/senate/publications_policies_resolutions/ups/UPS%20100/UPS%2010 0.006.pdf) Students with Special Needs: Please visit Disability Support Services (https://www.fullerton.edu/dss/) Academic Dishonesty Policy:
+
+[4] PDF page 22 | distance: 0.8069 | keyword matches: 1
+Q. Do we need to say anything about the rest (running the notebook, image classification, training, accuracy, etc)? A. No. In this assignment, we only focus on the model architecture (structure) itself. Alternative procedures for submitting work: In case of technical difficulties with the Canvas system or other online resources, your instructor will communicate with students directly through their CSUF email. The instructor will provide directions on alternative methods for submitting work and/or may extend submission deadlines. If email is not available, students may contact the department office for guidance. Authentication of student work: All assignments submitted for a grade in this class must be your individual work unless otherwise indicated. Student Support and Information: All course materials are posted on Canvas. All student emails are managed on Canvas and responded to within two business days. Technical Support: If you encounter any technical difficulties, contact the instructor immediately to document the problem. Then, contact: student IT help desk, email, phone (657) 278-8888, walk-in student genius center, online chat - log into portal; click "Online IT Help"; click "Live Chat." For issues with Canvas: Canvas Support Hotline (855) 302-7528, student support chat Course-related issues – please contact the course instructor (via the Canvas email system) Technical Competencies: If you met the prerequisite requirements (CPSC 362 or Computer Science graduate standing), no other technical competencies are required. Additional Information: Student Civility: Please see UPS 100.006 (http://www.fullerton.edu/senate/publications_policies_resolutions/ups/UPS%20100/UPS%2010 0.006.pdf) Students with Special Needs: Please
+
+RAG ANSWER:
+The instructor of CPSC 476 Edge AI is Ning Chen, Ph.D.
+
+========================================================================
+QUESTION: What is the late homework policy in the CPSC 476 Edge AI syllabus?
+
+Retrieved syllabus passages (hybrid keyword/vector ranking):
+
+[1] PDF page 7 | distance: 0.6831 | keyword matches: 2
+Per the university policy, twenty percent or less of class meeting time can be taught in an asynchronous online fashion if needed. If it occurs, an announcement email will be issued in advance. Please note that all assignments are tentative and subject to changes. Discussion Assignments (© 2026 Ning Chen, All Rights Reserved): Discussion Assignment - Acknowledgment Statement You must post (just type or copy-and-paste) the following: I have reviewed the following: 1. CPSC 476 syllabus 2. FAQs related to discussion/essay/project assignments 3. https://www.plagiarism.org/understanding-plagiarism/ (and I understand the severe consequences resulting from plagiarism and missing deadlines.) (Type your name here)
+
+[2] PDF page 6 | distance: 0.7778 | keyword matches: 2
+Attendance (Mandatory*): 20% Group Project: 10% Final Exam (online, take-home, hands-on, open-book): 50% Grades will be assigned at the highest category achieved as follows: A+: >=97% of the total points earned A: >=93% of the total points earned A-: >=90% of the total points earned B+: >=87% of the total points earned B: >=83% of the total points earned B-: >=80% of the total points earned C+: >=77% of the total points earned C: >=73% of the total points earned C-: >=70% of the total points earned D: >=60% of the total points earned F: < 60% of the total points earned No late assignments will be accepted. There are no make-ups for missed exams. No extra credit will be given. *Attendance (Mandatory): 70-100% attendance: 10% (this gives you some buffer for sickness, lateness and emergency; NO need to email me and get permission) Below 70% attendance: 0% (again, attendance is MANDATORY; if you missed so many attendances, there are NO excuses) Warning: Roll call occurs at the start of class—no exceptions. Please use your 30% buffer for late arrivals. Re-taking attendance wastes valuable instructional time. All lectures (mp4 and slides) are available on Canvas. The class time will be reserved for small group discussions. Attendance is mandatory. (Why small group discussions? Ans: Learning Pyramid)
+
+[3] PDF page 5 | distance: 0.5939 | keyword matches: 1
+4 (9/14/2026) Chapter 3 The Hardware of Edge AI Module – Edge AI Hardware.ppt 5 (9/21/2026) Chapter 4 Algorithms for Edge AI Module – Algorithms for Edge AI.ppt 6 (9/28/2026) Chapter 5 Tools and Expertise Module – Tools and Expertise.ppt 7 (10/5/2026) Module – Edge AI Development Workflow (Texas Instruments).ppt Optional readings: Chapter 7 How to Build a Dataset Chapter 8 Designing Edge AI Applications 8 (10/12/2026) Module – Handwritten Digit Recognition (MNIST classification with CNN on Colab).ppt Optional reading: Chapter 9 Developing Edge AI Applications 9 (10/19/2026) Module – CIFAR-10 Image Classification on Colab.mp4 Optional reading: Chapter 10 Evaluating, Deploying, and Supporting Edge AI Applications 10 (10/26/2026) Module – YOLOv7 Overview and Playgound.ppt 11 (11/2/2026) Module – ARM RK3588 single board computer.ppt 12 (11/9/2026) Module – Inexpensive Edge AI (RK3588 and YOLOv8 example).ppt 13 (11/16/2026) Module – Automatic Speech Recognition (ASR) OpenAI Whisper.ppt 14 (11/23/2026) Fall Recess (No Classes) 15 (11/30/2026) Module – LLM on inexpensive edge devices.ppt 16 (12/7/2026) Module – Exploring source code of an LLM (minGPT).ppt 17 (12/14/2026) Final Exam Week (Hands-On Take Home Final Exam) Grading Policy: Grading is based on total points earned. Discussions (on Canvas): 20%
+
+[4] PDF page 9 | distance: 0.6653 | keyword matches: 1
+Chapter 2 (Edge AI in the Real World) of the textbook FAQs: Q. What should I post for this discussion? A. You need to read Chapter 2 and summarize your readings. Q. Do I need to also search the Internet to find additional information? A. Yes (since you need to provide at least two references to meet the grading rubric). Q. What is the grading rubric for the discussion assignment? A. The grading rubric for all discussion assignments is: Category Pass (1 point) Fail (0 points) Minimum Effort At least 1000 words Does not meet the minimum
+
+RAG ANSWER:
+The late homework policy in the CPSC 476 Edge AI syllabus is as follows:
+
+- No late assignments will be accepted.
+- There are no make-ups for missed exams.
+- No extra credit will be given.
+
+Completed both required syllabus questions.
